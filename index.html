@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Arkanis — Desarrollo de aplicativos móviles y web a medida, arquitectura cloud y ciberseguridad nativa (Security by Design)." />
+    <title>Arkanis | Arquitectura inteligente. Seguridad continua.</title>
+    <link rel="icon" type="image/png" href="assets/img/logo-arkanis.png" />
+
+    <!-- Tipografías Oficiales -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <!-- Navegación Fija con Glassmorphism -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="brand" aria-label="Arkanis Inicio">
+                <svg class="brand-svg" width="38" height="38" viewBox="0 0 40 40" fill="none"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="arkanisGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#06B6D4" />
+                            <stop offset="100%" stop-color="#6366F1" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="20,3 35,11.5 35,28.5 20,37 5,28.5 5,11.5" stroke="url(#arkanisGrad)"
+                        stroke-width="2.2" fill="rgba(6, 182, 212, 0.08)" />
+                    <path d="M12.5 28L20 12.5L27.5 28" stroke="#F1F5F9" stroke-width="2.4" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M15.2 23H24.8" stroke="#06B6D4" stroke-width="2.2" stroke-linecap="round" />
+                    <circle cx="20" cy="18.5" r="2" fill="#10B981" />
+                </svg>
+                <span class="brand-name">ARKANI<span class="brand-accent">S</span></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#soluciones">Soluciones</a>
+                <a href="#metodologia">Metodología</a>
+                <a href="#planes">Planes</a>
+                <a href="#casos">Casos de Uso</a>
+                <a href="#trust-center">Trust Center</a>
+                <a href="#diagnostico" class="btn btn-primary btn-sm">Diagnóstico Gratuito</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION (ENCUADRE OPTIMIZADO PARA PRIMERA VISTA) -->
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge">
+                        <span class="pulse-dot"></span>
+                        <span>ARQUITECTURA CLOUD + CIBERSEGURIDAD NATIVA</span>
+                    </div>
+                    <h1>Construimos software de alto rendimiento. <span>Blindamos cada línea</span> desde el diseño.
+                    </h1>
+                    <p class="hero-subtitle">
+                        Desarrollamos aplicativos móviles, plataformas web e infraestructura en la nube con protocolos
+                        de seguridad empresarial integrados para que escales sin interrupciones.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#diagnostico" class="btn btn-primary">Solicitar Diagnóstico Técnico Gratuito</a>
+                        <a href="#soluciones" class="btn btn-ghost">Explorar Arquitectura</a>
+                    </div>
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <span class="metric-value">99.95%</span>
+                            <span class="metric-label">SLA Disponibilidad</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-value">-40%</span>
+                            <span class="metric-label">Costo Correctivo</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-value">OWASP / ISO</span>
+                            <span class="metric-label">Security by Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel Interactivo de Flujo Cifrado -->
+                <div class="hero-visual">
+                    <div class="security-console">
+                        <div class="console-header">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="console-title">arkanis-core://pipeline-shield</span>
+                            <span class="status-pill"><span class="status-dot"></span> ACTIVE</span>
+                        </div>
+
+                        <div class="pipeline-steps">
+                            <div class="pipeline-node active" data-layer="0">
+                                <div class="node-icon">01</div>
+                                <div class="node-info">
+                                    <strong>Capa de Aplicación (Web / Móvil)</strong>
+                                    <span>Clean Architecture • Validación estricta de entrada</span>
+                                </div>
+                                <span class="node-tag">VERIFIED</span>
+                            </div>
+
+                            <div class="pipeline-connector"></div>
+
+                            <div class="pipeline-node" data-layer="1">
+                                <div class="node-icon">02</div>
+                                <div class="node-info">
+                                    <strong>Túnel Cifrado & Identidad</strong>
+                                    <span>TLS 1.3 • Certificate Pinning • MFA Zero-Trust</span>
+                                </div>
+                                <span class="node-tag">ENCRYPTED</span>
+                            </div>
+
+                            <div class="pipeline-connector"></div>
+
+                            <div class="pipeline-node" data-layer="2">
+                                <div class="node-icon">03</div>
+                                <div class="node-info">
+                                    <strong>Orquestación Cloud & WAF</strong>
+                                    <span>Autoescalado • SAST • Monitoreo continuo 24/7</span>
+                                </div>
+                                <span class="node-tag">PROTECTED</span>
+                            </div>
+                        </div>
+
+                        <div class="console-footer">
+                            <code
+                                id="liveLogText">> [OK] Auditoría SAST completada: 0 vulnerabilidades críticas detectadas.</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. BARRA DE AUTORIDAD Y ESTÁNDARES -->
+        <section class="authority-bar">
+            <div class="container">
+                <p class="authority-label">TECNOLOGÍAS Y MARCOS DE SEGURIDAD BAJO LOS QUE OPERAMOS</p>
+                <div class="standards-grid">
+                    <span class="standard-pill"><span class="std-dot"></span>AWS CLOUD</span>
+                    <span class="standard-pill"><span class="std-dot"></span>GOOGLE CLOUD</span>
+                    <span class="standard-pill"><span class="std-dot"></span>MICROSOFT AZURE</span>
+                    <span class="standard-pill"><span class="std-dot"></span>OWASP TOP 10</span>
+                    <span class="standard-pill"><span class="std-dot"></span>ISO/IEC 27001</span>
+                    <span class="standard-pill"><span class="std-dot"></span>KUBERNETES</span>
+                    <span class="standard-pill"><span class="std-dot"></span>FLUTTER & REACT</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PROBLEMA VS SOLUCIÓN (BENTO GRID EQUILIBRADO) -->
+        <section class="section" id="soluciones">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">ARQUITECTURA UNIFICADA</span>
+                    <h2>La velocidad sin control es vulnerabilidad</h2>
+                    <p>Eliminamos la brecha entre fábricas de software tradicionales y auditorías tardías mediante
+                        ingeniería modular blindada desde su origen.</p>
+                </div>
+
+                <div class="bento-grid" id="bentoGrid">
+                    <!-- Tarjeta 1 -->
+                    <article class="bento-card">
+                        <div class="card-badge">01 / INGENIERÍA DE SOFTWARE</div>
+                        <h3>Desarrollo Ágil sin Deuda Técnica</h3>
+                        <p>Construimos aplicativos móviles (iOS/Android) y plataformas web modulares con código limpio,
+                            escalabilidad horizontal y tiempos de respuesta inferiores a 100 ms listos para soportar
+                            picos de tráfico empresarial.</p>
+                        <ul class="card-list">
+                            <li>Arquitecturas multi-tenant y microservicios desacoplados</li>
+                            <li>Integración fluida con ERPs, CRMs y pasarelas financieras</li>
+                            <li>Transferencia tecnológica y documentación técnica completa</li>
+                        </ul>
+                    </article>
+
+                    <!-- Tarjeta 2 -->
+                    <article class="bento-card">
+                        <div class="card-badge accent-indigo">02 / CIBERSEGURIDAD NATIVA</div>
+                        <h3>Security by Design</h3>
+                        <p>Integramos controles defensivos desde la primera línea de código. Ejecutamos análisis
+                            estático (SAST), pruebas de penetración pre-producción y cifrado extremo a extremo antes de
+                            exponer cualquier activo a internet.</p>
+                        <ul class="card-list">
+                            <li>Mitigación nativa contra inyecciones, fugas y suplantación</li>
+                            <li>Gestión de identidades Zero-Trust y autenticación multifactor</li>
+                            <li>Alineación directa con estándares OWASP e ISO/IEC 27001</li>
+                        </ul>
+                    </article>
+
+                    <!-- Tarjeta 3 -->
+                    <article class="bento-card">
+                        <div class="card-badge">03 / GOBERNANZA</div>
+                        <h3>Un Solo Socio Estratégico</h3>
+                        <p>Elimina la fricción operativa y contractual entre tu equipo de desarrollo, tu proveedor cloud
+                            y tus auditores externos de seguridad bajo una sola arquitectura unificada.</p>
+                        <ul class="card-list">
+                            <li>Responsabilidad técnica centralizada de punta a punta</li>
+                            <li>Entregables auditables en cada sprint de desarrollo</li>
+                        </ul>
+                    </article>
+
+                    <!-- Tarjeta 4 -->
+                    <article class="bento-card">
+                        <div class="card-badge accent-emerald">04 / RESILIENCIA</div>
+                        <h3>Monitoreo y Continuidad 24/7</h3>
+                        <p>Vigilancia proactiva de superficie de ataque, alertas tempranas ante anomalías y protocolos
+                            automatizados de recuperación ante desastres (DRP).</p>
+                        <ul class="card-list">
+                            <li>Respaldos cifrados automatizados con pruebas de restauración</li>
+                            <li>Acuerdos de Nivel de Servicio (SLA) garantizados por contrato</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. METODOLOGÍA EN 4 ETAPAS + AUTODIAGNÓSTICO RÁPIDO -->
+        <section class="section section-alt" id="metodologia">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">PROCESO VERIFICABLE</span>
+                    <h2>Metodología Security by Design en 4 Fases</h2>
+                    <p>Sin cajas negras: cada proyecto avanza con hitos técnicos auditables y entregables tangibles para
+                        tu empresa.</p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <span class="step-num">FASE 01</span>
+                        <h3>Modelado de Amenazas & Arquitectura</h3>
+                        <p>Definimos requerimientos funcionales, diagramas cloud, flujos de datos y controles de
+                            seguridad antes de escribir código.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">FASE 02</span>
+                        <h3>Desarrollo Modular Seguro</h3>
+                        <p>Construcción iterativa bajo estándares OWASP, control de versiones auditado y revisión
+                            continua de dependencias.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">FASE 03</span>
+                        <h3>Auditoría SAST & Pentesting</h3>
+                        <p>Pruebas de estrés, validación de cabeceras, cifrado y corrección de hallazgos previo al paso
+                            a producción.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">FASE 04</span>
+                        <h3>Despliegue Cloud & Transferencia</h3>
+                        <p>Puesta en marcha con alta disponibilidad, entrega de repositorios, manuales operativos y
+                            monitoreo activo.</p>
+                    </div>
+                </div>
+
+                <!-- Mini Calculadora / Checklist de Madurez Digital -->
+                <div class="readiness-box">
+                    <div class="readiness-header">
+                        <div>
+                            <span class="section-tag">CHECKLIST INTERACTIVO</span>
+                            <h3>Evalúa el nivel de blindaje de tu ecosistema actual</h3>
+                            <p>Marca los controles que tu empresa ya tiene implementados hoy:</p>
+                        </div>
+                        <div class="readiness-score-card">
+                            <span class="score-label">ÍNDICE DE MADUREZ</span>
+                            <span class="score-value" id="readinessScore">0%</span>
+                            <span class="score-status" id="readinessStatus">Exposición Alta</span>
+                        </div>
+                    </div>
+
+                    <div class="checklist-grid" id="readinessChecklist">
+                        <label class="check-item">
+                            <input type="checkbox" value="25" />
+                            <span>Certificados SSL/TLS vigentes y cabeceras HTTP de seguridad (HSTS / CSP)
+                                activas.</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" value="25" />
+                            <span>Respaldos automatizados diarios aislados y probados ante desastres.</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" value="25" />
+                            <span>Auditoría de código o pruebas de vulnerabilidades realizadas en los últimos 6
+                                meses.</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" value="25" />
+                            <span>Autenticación multifactor (MFA) y control de accesos por roles en sistemas
+                                críticos.</span>
+                        </label>
+                    </div>
+
+                    <div class="readiness-footer">
+                        <p id="readinessRecommendation">Selecciona los controles activos para obtener una recomendación
+                            inmediata o solicita una auditoría completa.</p>
+                        <a href="#diagnostico" class="btn btn-primary btn-sm" id="applyReadinessBtn">Solicitar Auditoría
+                            de Brechas</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PAQUETES ESCALABLES -->
+        <section class="section" id="planes">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">PORTAFOLIO COMERCIAL</span>
+                    <h2>Planes Escalables con Blindaje Nativo</h2>
+                    <p>Selecciona tu escenario operativo actual para resaltar la arquitectura recomendada.</p>
+
+                    <div class="focus-toggle" role="group" aria-label="Selector de enfoque empresarial">
+                        <button class="toggle-btn active" data-focus="all">Ver Todos los Planes</button>
+                        <button class="toggle-btn" data-focus="launch">Lanzar un Nuevo Producto</button>
+                        <button class="toggle-btn" data-focus="scale">Blindar y Escalar Operación</button>
+                    </div>
+                </div>
+
+                <div class="plans-grid">
+                    <!-- Plan Start -->
+                    <div class="plan-card" data-category="launch">
+                        <div class="plan-top">
+                            <span class="plan-tier">ARKANIS START</span>
+                            <p class="plan-desc">Ideal para pymes en digitalización, MVPs de startups y lanzamientos
+                                ágiles.</p>
+                        </div>
+                        <div class="plan-sla">Soporte 8x5 • Respuesta < 8 horas</div>
+                                <div class="plan-group">
+                                    <h4>Desarrollo y Cloud</h4>
+                                    <ul>
+                                        <li>Sitio web corporativo o Landing transaccional</li>
+                                        <li>Despliegue en nube administrada</li>
+                                        <li>Integración básica de APIs y pasarelas</li>
+                                    </ul>
+                                </div>
+                                <div class="plan-group">
+                                    <h4>Ciberseguridad Incluida</h4>
+                                    <ul>
+                                        <li>Certificados SSL/TLS avanzados</li>
+                                        <li>Hardening básico de servidor y WAF estándar</li>
+                                        <li>Backups automatizados diarios</li>
+                                    </ul>
+                                </div>
+                                <div class="plan-deliverable">
+                                    <strong>Entregables:</strong> Código fuente, guía de despliegue y reporte SSL/WAF.
+                                </div>
+                                <div class="plan-actions">
+                                    <a href="#diagnostico" class="btn btn-ghost btn-full"
+                                        data-select-plan="Arkanis Start">Solicitar Propuesta Start</a>
+                                    <a href="https://wa.me/51902720535?text=Hola%20Arkanis%2C%20me%20interesa%20informaci%C3%B3n%20sobre%20el%20plan%20ARKANIS%20START."
+                                        target="_blank" rel="noopener noreferrer" class="wa-inline-link">Consultar Start
+                                        por WhatsApp →</a>
+                                </div>
+                        </div>
+
+                        <!-- Plan Growth -->
+                        <div class="plan-card featured" data-category="launch scale">
+                            <div class="featured-ribbon">MÁS SOLICITADO B2B</div>
+                            <div class="plan-top">
+                                <span class="plan-tier">ARKANIS GROWTH</span>
+                                <p class="plan-desc">Para empresas medianas en expansión, EdTech, Fintech y comercio
+                                    electrónico.</p>
+                            </div>
+                            <div class="plan-sla">Soporte 16x7 • Monitoreo preventivo • < 2h</div>
+                                    <div class="plan-group">
+                                        <h4>Desarrollo y Cloud</h4>
+                                        <ul>
+                                            <li>Aplicativo móvil (iOS/Android) o plataforma web a medida</li>
+                                            <li>Arquitectura modular cloud con autoescalado</li>
+                                            <li>Panel analítico y gestión granular de roles</li>
+                                        </ul>
+                                    </div>
+                                    <div class="plan-group">
+                                        <h4>Ciberseguridad Incluida</h4>
+                                        <ul>
+                                            <li>Auditoría de código estático (SAST)</li>
+                                            <li>Cifrado de datos en tránsito y reposo + MFA</li>
+                                            <li>Pruebas de penetración (Pentesting) pre-lanzamiento</li>
+                                        </ul>
+                                    </div>
+                                    <div class="plan-deliverable">
+                                        <strong>Entregables:</strong> Repositorio documentado, arquitectura cloud e
+                                        informe de pentesting.
+                                    </div>
+                                    <div class="plan-actions">
+                                        <a href="#diagnostico" class="btn btn-primary btn-full"
+                                            data-select-plan="Arkanis Growth">Solicitar Propuesta Growth</a>
+                                        <a href="https://wa.me/51902720535?text=Hola%20Arkanis%2C%20me%20interesa%20informaci%C3%B3n%20t%C3%A9cnica%20y%20comercial%20sobre%20el%20plan%20ARKANIS%20GROWTH."
+                                            target="_blank" rel="noopener noreferrer" class="wa-inline-link">Consultar
+                                            Growth por WhatsApp →</a>
+                                    </div>
+                            </div>
+
+                            <!-- Plan Enterprise -->
+                            <div class="plan-card" data-category="scale">
+                                <div class="plan-top">
+                                    <span class="plan-tier">ARKANIS ENTERPRISE</span>
+                                    <p class="plan-desc">Diseñado para corporaciones, instituciones, banca y operaciones
+                                        de misión crítica.</p>
+                                </div>
+                                <div class="plan-sla">Soporte 24/7 • SLA 99.95% • Crítico < 30 min</div>
+                                        <div class="plan-group">
+                                            <h4>Desarrollo y Cloud</h4>
+                                            <ul>
+                                                <li>Ecosistemas multi-tenant de alta concurrencia</li>
+                                                <li>Orquestación cloud híbrida / multi-nube</li>
+                                                <li>Integraciones ERP/CRM complejas y automatización</li>
+                                            </ul>
+                                        </div>
+                                        <div class="plan-group">
+                                            <h4>Ciberseguridad Incluida</h4>
+                                            <ul>
+                                                <li>Cumplimiento normativo (ISO 27001 / Protección de Datos)</li>
+                                                <li>Monitoreo continuo de amenazas (SOC/SIEM)</li>
+                                                <li>Pentesting trimestral, Keystore y certificate pinning</li>
+                                            </ul>
+                                        </div>
+                                        <div class="plan-deliverable">
+                                            <strong>Entregables:</strong> Plan DRP, matriz de cumplimiento normativo y
+                                            soporte dedicado 24/7.
+                                        </div>
+                                        <div class="plan-actions">
+                                            <a href="#diagnostico" class="btn btn-ghost btn-full"
+                                                data-select-plan="Arkanis Enterprise">Contactar Arquitectura
+                                                Enterprise</a>
+                                            <a href="https://wa.me/51902720535?text=Hola%20Arkanis%2C%20buscamos%20evaluar%20el%20plan%20ARKANIS%20ENTERPRISE%20y%20coordinar%20una%20reuni%C3%B3n%20ejecutiva."
+                                                target="_blank" rel="noopener noreferrer"
+                                                class="wa-inline-link">Coordinar reunión por WhatsApp →</a>
+                                        </div>
+                                </div>
+                            </div>
+                        </div>
+        </section>
+
+        <!-- 6. CASOS DE USO POR INDUSTRIA (TABS DINÁMICOS) -->
+        <section class="section section-alt" id="casos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">IMPACTO SECTORIAL</span>
+                    <h2>Soluciones Diseñadas para Entornos Críticos</h2>
+                    <p>Explora cómo aplicamos nuestra arquitectura unificada según las exigencias normativas y
+                        operativas de cada industria.</p>
+                </div>
+
+                <div class="tabs-wrapper">
+                    <div class="tabs-nav" role="tablist">
+                        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="fintech">Banca &
+                            Fintech</button>
+                        <button class="tab-btn" role="tab" aria-selected="false" data-tab="edtech">Educación
+                            (EdTech)</button>
+                        <button class="tab-btn" role="tab" aria-selected="false" data-tab="retail">Comercio &
+                            Retail</button>
+                        <button class="tab-btn" role="tab" aria-selected="false" data-tab="corp">Sector
+                            Corporativo</button>
+                    </div>
+
+                    <div class="tab-content-box" id="tabContent">
+                        <!-- Panel 1: Fintech -->
+                        <div class="tab-panel active" id="panel-fintech">
+                            <div class="case-grid">
+                                <div class="case-details">
+                                    <span class="case-sector">BANCA & FINTECH</span>
+                                    <h3>Billeteras Digitales y Pasarelas de Alta Transaccionalidad</h3>
+                                    <p><strong>Reto técnico:</strong> Procesar miles de transacciones por minuto
+                                        evitando fraudes por manipulación de API, suplantación de dispositivos o
+                                        intercepción de sesiones.</p>
+                                    <p><strong>Arquitectura Arkanis:</strong> Microservicios en Kubernetes con
+                                        autoescalado, firma criptográfica HMAC-SHA256 por petición, certificate pinning
+                                        en apps móviles y monitoreo antifraude en tiempo real.</p>
+                                </div>
+                                <div class="case-kpis">
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">99.98%</span>
+                                        <span class="kpi-text">Uptime en horas pico</span>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">0</span>
+                                        <span class="kpi-text">Brechas de integridad</span>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">
+                                            < 85 ms</span>
+                                                <span class="kpi-text">Latencia promedio de API</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: EdTech -->
+                        <div class="tab-panel" id="panel-edtech">
+                            <div class="case-grid">
+                                <div class="case-details">
+                                    <span class="case-sector">EDUCACIÓN SUPERIOR & EDTECH</span>
+                                    <h3>Plataformas Multi-Tenant de Aprendizaje y Evaluación Segura</h3>
+                                    <p><strong>Reto técnico:</strong> Soportar picos masivos de concurrencia durante
+                                        exámenes finales institucionales garantizando la privacidad de datos
+                                        estudiantiles y trazabilidad académica.</p>
+                                    <p><strong>Arquitectura Arkanis:</strong> Aislamiento lógico por institución
+                                        (multi-tenant), CDN global con caché inteligente, control de acceso basado en
+                                        roles (RBAC) y cumplimiento estricto de protección de datos personales.</p>
+                                </div>
+                                <div class="case-kpis">
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">+50k</span>
+                                        <span class="kpi-text">Usuarios concurrentes</span>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">100%</span>
+                                        <span class="kpi-text">Trazabilidad de auditoría</span>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">-45%</span>
+                                        <span class="kpi-text">Costo de infraestructura cloud</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 3: Retail -->
+                        <div class="tab-panel" id="panel-retail">
+                            <div class="case-grid">
+                                <div class="case-details">
+                                    <span class="case-sector">COMERCIO & RETAIL</span>
+                                    <h3>E-Commerce Omnicanal y Aplicativos de Fidelización</h3>
+                                    <p><strong>Reto técnico:</strong> Evitar caídas durante campañas de alta demanda
+                                        (Cyber Days) y proteger los flujos de pago contra ataques automatizados de bots
+                                        y scraping.</p>
+                                    <p><strong>Arquitectura Arkanis:</strong> Frontend ultrarrápido desplegado en Edge,
+                                        WAF gestionado con mitigación DDoS, sincronización en tiempo real con
+                                        inventarios ERP y checkout blindado.</p>
+                                </div>
+                                <div class="case-kpis">
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">+32%</span>
+                                        <span class="kpi-text">Conversión móvil</span>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">99/100</span>
+                                        <span class="kpi-text">Score Core Web Vitals</span>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">100%</span>
+                                        <span class="kpi-text">Bloqueo de tráfico malicioso</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 4: Corporativo -->
+                        <div class="tab-panel" id="panel-corp">
+                            <div class="case-grid">
+                                <div class="case-details">
+                                    <span class="case-sector">SECTOR CORPORATIVO & OPERACIONES</span>
+                                    <h3>Modernización de Sistemas Legacy y Automatización Interna</h3>
+                                    <p><strong>Reto técnico:</strong> Migrar procesos críticos alojados en servidores
+                                        locales obsoletos hacia entornos cloud modernos sin detener la operación diaria
+                                        de la empresa.</p>
+                                    <p><strong>Arquitectura Arkanis:</strong> Migración progresiva por fases, túneles
+                                        VPN privados hacia bases de datos centrales, autenticación única corporativa
+                                        (SSO) y respaldos inmutables.</p>
+                                </div>
+                                <div class="case-kpis">
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">0 hrs</span>
+                                        <span class="kpi-text">Inactividad en migración</span>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">ISO</span>
+                                        <span class="kpi-text">Controles 27001 listos</span>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <span class="kpi-num">3.5x</span>
+                                        <span class="kpi-text">Velocidad de procesos internos</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CENTRO DE CONFIANZA VERIFICABLE (TRUST CENTER) -->
+        <section class="section" id="trust-center">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">GOBERNANZA Y TRANSPARENCIA</span>
+                    <h2>Centro de Confianza Arkanis</h2>
+                    <p>Compromisos técnicos y contractuales que respaldan cada proyecto desarrollado para nuestros
+                        clientes.</p>
+                </div>
+
+                <div class="trust-grid">
+                    <div class="trust-card">
+                        <span class="trust-code">NDA // CONFIDENCIALIDAD</span>
+                        <h3>Acuerdos de Confidencialidad Previos</h3>
+                        <p>Firmamos NDA bilateral antes de revisar código fuente, credenciales o arquitectura interna.
+                            Tus activos intelectuales y datos de negocio permanecen bajo estricto resguardo legal.</p>
+                    </div>
+
+                    <div class="trust-card">
+                        <span class="trust-code">OWASP & ISO/IEC 27001</span>
+                        <h3>Estándares de Ingeniería Segura</h3>
+                        <p>Nuestros desarrollos aplican controles verificables contra el OWASP Top 10, gestión segura de
+                            secretos en bóvedas cifradas y principios de mínimo privilegio.</p>
+                    </div>
+
+                    <div class="trust-card">
+                        <span class="trust-code">PROPIEDAD INTELECTUAL</span>
+                        <h3>100% Propiedad del Cliente</h3>
+                        <p>Al concluir cada hito contractual, entregamos el acceso total a repositorios, infraestructura
+                            cloud configurada y documentación técnica sin ataduras propietarias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CIERRE DE CONVERSIÓN (DIAGNÓSTICO EXPRESS 48H + WHATSAPP DIRECTO) -->
+        <section class="section section-cta" id="diagnostico">
+            <div class="container">
+                <div class="cta-box">
+                    <div class="cta-info">
+                        <span class="section-tag">EVALUACIÓN TÉCNICA SIN COSTO</span>
+                        <h2>¿Qué tan expuesto está tu ecosistema digital hoy?</h2>
+                        <p>
+                            Recibe una evaluación inicial de rendimiento web, arquitectura cloud y superficie de ataque
+                            visible en menos de <strong>48 horas</strong>, seguida de una sesión de 20 minutos con un
+                            Arquitecto de Soluciones de Arkanis.
+                        </p>
+                        <ul class="trust-checks">
+                            <li>✓ Acuerdo de Confidencialidad (NDA) disponible antes de iniciar</li>
+                            <li>✓ Informe ejecutivo accionable sin compromiso comercial</li>
+                            <li>✓ Revisión de cabeceras de seguridad, SSL/TLS y tiempos de carga</li>
+                        </ul>
+
+                        <div class="direct-contact-card">
+                            <span class="direct-label">¿PREFIERES COORDINACIÓN INMEDIATA?</span>
+                            <a href="https://wa.me/51902720535?text=Hola%20Arkanis%2C%20quisiera%20coordinar%20una%20Auditor%C3%ADa%20Express%20de%20Seguridad%20y%20Rendimiento%20(48h)%20para%20mi%20empresa."
+                                target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path
+                                        d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.41ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.46-4.44 9.88-9.88 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+                                </svg>
+                                <span>Escribir por WhatsApp (+51 902 720 535)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="diagnostic-form" id="diagnosticForm" novalidate>
+                        <div class="form-group">
+                            <label for="fullName">Nombre y Cargo *</label>
+                            <input type="text" id="fullName" name="fullName"
+                                placeholder="Ej. Carlos Mendoza — Gerente de TI" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="corpEmail">Correo Corporativo *</label>
+                            <input type="email" id="corpEmail" name="corpEmail" placeholder="nombre@tuempresa.com"
+                                required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="projectScope">Enfoque o Plan de Interés</label>
+                            <select id="projectScope" name="projectScope">
+                                <option value="Diagnóstico Express 48h">Auditoría Express de Seguridad y Rendimiento
+                                    (48h)</option>
+                                <option value="Arkanis Start">Arkanis Start — Nuevo Sitio Web / MVP</option>
+                                <option value="Arkanis Growth">Arkanis Growth — App Móvil / Plataforma a Medida</option>
+                                <option value="Arkanis Enterprise">Arkanis Enterprise — Arquitectura Crítica / SOC
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="targetUrl">URL actual o breve descripción del proyecto *</label>
+                            <input type="text" id="targetUrl" name="targetUrl"
+                                placeholder="https://tuempresa.com o App móvil B2B" required />
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Agendar Evaluación con un
+                            Arquitecto</button>
+                        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER (SIN REDES SOCIALES INACTIVAS, CON CONTACTO DIRECTO) -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#inicio" class="brand">
+                    <svg class="brand-svg" width="36" height="36" viewBox="0 0 40 40" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="arkanisGradFooter" x1="4" y1="4" x2="36" y2="36"
+                                gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#06B6D4" />
+                                <stop offset="100%" stop-color="#6366F1" />
+                            </linearGradient>
+                        </defs>
+                        <polygon points="20,3 35,11.5 35,28.5 20,37 5,28.5 5,11.5" stroke="url(#arkanisGradFooter)"
+                            stroke-width="2.2" fill="rgba(6, 182, 212, 0.08)" />
+                        <path d="M12.5 28L20 12.5L27.5 28" stroke="#F1F5F9" stroke-width="2.4" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M15.2 23H24.8" stroke="#06B6D4" stroke-width="2.2" stroke-linecap="round" />
+                        <circle cx="20" cy="18.5" r="2" fill="#10B981" />
+                    </svg>
+                    <span class="brand-name">ARKANI<span class="brand-accent">S</span></span>
+                </a>
+                <p class="footer-slogan">Arquitectura inteligente. Seguridad continua.</p>
+                <p class="footer-copy">Desarrollo de aplicativos móviles y web a medida, arquitectura cloud y
+                    ciberseguridad nativa bajo metodología Security by Design.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#soluciones">Arquitectura Unificada</a></li>
+                    <li><a href="#metodologia">Metodología Security by Design</a></li>
+                    <li><a href="#planes">Planes Empresariales</a></li>
+                    <li><a href="#casos">Casos de Uso por Industria</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Confianza & Contacto</h4>
+                <ul>
+                    <li><a href="#trust-center">Política NDA y Propiedad Intelectual</a></li>
+                    <li><a href="#diagnostico">Diagnóstico Express (48h)</a></li>
+                    <li><a href="https://wa.me/51902720535?text=Hola%20Arkanis%2C%20quisiera%20hacer%20una%20consulta%20t%C3%A9cnica."
+                            target="_blank" rel="noopener noreferrer">WhatsApp: +51 902 720 535</a></li>
+                    <li><span class="system-status"><span class="status-dot"></span> Sistemas Operativos (99.98%)</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 Arkanis. Todos los derechos reservados.</span>
+            <span class="mono-tag">SECURITY_BY_DESIGN // v2026.2</span>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DISCRETO DE WHATSAPP -->
+    <a href="https://wa.me/51902720535?text=Hola%20Arkanis%2C%20quisiera%20conversar%20con%20un%20arquitecto%20de%20soluciones%20sobre%20un%20proyecto."
+        target="_blank" rel="noopener noreferrer" class="whatsapp-float"
+        aria-label="Contactar a Arkanis por WhatsApp al +51 902 720 535" title="WhatsApp Directo: +51 902 720 535">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+                d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.41ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.46-4.44 9.88-9.88 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+        </svg>
+        <span class="wa-tooltip">WhatsApp Directo</span>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
